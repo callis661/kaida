@@ -2,14 +2,14 @@ import streamlit as st
 from database import initialise_database
 
 st.set_page_config(
-    page_title="Kaida Studio",
+    page_title="Kaida Matcha",
     page_icon="🍵",
     layout="wide"
 )
 
 initialise_database()
 
-st.title("kaida studio.")
+st.title("kaida matcha.")
 st.caption("Internal operations & analytics")
 
 st.header("Pop-up planner")
